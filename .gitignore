@@ -1,0 +1,30 @@
+﻿# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+# ===== 测试与覆盖率 =====
+.pytest_cache/
+.coverage
+htmlcov/
+# ===== 密钥与环境变量 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# ===== 日志 =====
+logs/
+*.log
+*.log.*
+# ===== 评测产物（含真实公司制度与原始机器路径，不入库）=====
+code/hr-agent/backend/evals/reports/
+code/hr-agent/backend/uploads/
+*.docx
+*.pdf
+# ===== 编辑器与系统 =====
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db

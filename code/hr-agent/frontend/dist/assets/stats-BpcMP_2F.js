@@ -1,0 +1,1 @@
+import{r as t}from"./index-BaE3FvLo.js";const a={getDashboardStats(){return t.get("/stats/dashboard")},getRecruitmentTrend(e=30){return t.get("/stats/recruitment-trend",{params:{days:e}})},getTrainingCompletionStats(){return t.get("/stats/training-completion")},getRecentActivities(e=10,r=0){return t.get("/stats/recent-activities",{params:{limit:e,offset:r}})}};export{a as s};
